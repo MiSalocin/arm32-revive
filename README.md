@@ -42,16 +42,16 @@ known issues.
 
 | Title | Version | Engine | Notes |
 |---|---|---|---|
-| Angry Birds (classic) | 8.0.3 | Rovio fusion | |
-| Angry Birds Rio | 2.6.13 | Rovio fusion | |
-| Angry Birds Rio | 1.0.0 (2011) | Rovio ka3d, GLES 1.1 | installs beside 2.6.13 as `com.rovio.angrybirdsrio100` |
-| Angry Birds Seasons | 6.6.2 | Rovio fusion | |
-| Angry Birds Seasons | 3.1.1 | Rovio fusion | |
-| Angry Birds Space HD | 2.2.14 | Rovio fusion | |
-| Angry Birds Star Wars HD | 1.5.13 | Rovio fusion | |
-| Angry Birds Star Wars II | 1.9.25 (Amazon) | Rovio fusion | the Google Play build needs dead servers; use the Amazon one |
-| Angry Birds Star Wars II | 2.1 (rework) | Rovio fusion | |
-| Angry Birds Stella | 1.1.5 | Rovio fusion | the Zappar scanner says "not available" |
+| Angry Birds (classic) | [8.0.3](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds/angry-birds-8-0-3-release/angry-birds-classic-8-0-3-2-android-apk-download/) and [7.8.0](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds/angry-birds-7-8-0-release/angry-birds-7-8-0-android-apk-download/) | Rovio fusion | |
+| Angry Birds Rio     | [2.6.13](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-rio/angry-birds-rio-2-6-13-release/angry-birds-rio-2-6-13-android-apk-download/) | Rovio fusion | |
+| Angry Birds Rio     | [1.0.0](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-rio/angry-birds-rio-1-0-0-release/angry-birds-rio-1-0-0-android-apk-download/) (2011) | Rovio ka3d, GLES 1.1 | installs beside 2.6.13 as `com.rovio.angrybirdsrio100` |
+| Angry Birds Seasons | [6.6.2](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-seasons/angry-birds-seasons-6-6-2-release/angry-birds-seasons-6-6-2-android-apk-download/) | Rovio fusion | |
+| Angry Birds Seasons | [3.1.1](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-seasons/angry-birds-seasons-3-1-1-release/angry-birds-seasons-3-1-1-android-apk-download/) | Rovio fusion | |
+| Angry Birds Space HD | [2.2.14](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-space-hd/angry-birds-space-hd-2-2-14-release/angry-birds-space-hd-2-2-14-android-apk-download/) | Rovio fusion | |
+| Angry Birds Star Wars HD | [1.5.13](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-star-wars-hd-2/angry-birds-star-wars-hd-2-1-5-13-release/angry-birds-star-wars-hd-1-5-13-android-apk-download/) | Rovio fusion | |
+| Angry Birds Star Wars II | 1.9.25 (Amazon) | Rovio fusion | the Google Play build had dead servers; use the Amazon one |
+| Angry Birds Star Wars II | [2.1](https://www.youtube.com/watch?v=ZKyENpZ1maU) (rework) | Rovio fusion | |
+| Angry Birds Stella | [1.1.5](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-slingshot-stella/angry-birds-slingshot-stella-1-1-5-release/angry-birds-slingshot-stella-1-1-5-android-apk-download/) | Rovio fusion | the Zappar scanner says "not available" |
 | 99 Bricks Wizard Academy | 2.5.0 | Unity 4.7 + Mono | |
 | Doodle Jump SpongeBob SquarePants | 1.02 | Unity 4.3 + Mono | sometimes hangs on the first logo (a race in Unity itself): restart it; short stutters while Mono compiles |
 | Minecraft: Story Mode | 1.37 | Telltale | 5.6 GB split set, see its journal |
