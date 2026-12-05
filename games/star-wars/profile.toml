@@ -13,7 +13,7 @@ version_name = "1.5.13"
 version_code = 151300
 min_sdk      = 16
 target_sdk   = 26
-original     = "original/com_rovio_angrybirdsstarwarshd_premium_iap-151300.apk"
+original     = "../apks/com.rovio.angrybirdsstarwarshd.premium.iap.151300.apk"
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 

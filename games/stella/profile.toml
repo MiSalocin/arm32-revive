@@ -16,7 +16,7 @@ version_code = 1152
 # smallest step from the original's behaviour that installs.
 min_sdk      = 24
 target_sdk   = 24
-original     = "original/com.rovio.angrybirdsstella.1152.apk"
+original     = "../apks/com.rovio.angrybirdsstella_1.1.5.apk"
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 

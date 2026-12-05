@@ -13,7 +13,7 @@ version_name = "1.02"
 version_code = 25
 min_sdk      = 10
 target_sdk   = 26
-original     = "original/com.mtvn.SpongeBobDoodleJump-1.02.apk"
+original     = "../apks/com.mtvn.SpongeBobDoodleJump-_.02.apk"
 activity     = "com.upsight.unity.UnityPlayerNativeActivity"  # launcher (devgate)
 signer_dn    = "CN=MTV Networks"
 signer_sha256 = "88dfce8e9b2296e23703bcddfdfbb4db869afc65b1fbdacbb61808ff73525d33"

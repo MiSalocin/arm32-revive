@@ -16,7 +16,7 @@ version_name = "2.6.13"
 version_code = 2676
 min_sdk      = 16
 target_sdk   = 26
-original     = "original/com.rovio.angrybirdsrio.2676.apk"
+original     = "../apks/com.rovio.angrybirdsrio_2.6.13.apk"
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 

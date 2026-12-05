@@ -17,12 +17,9 @@ version_name = "3.1.1"
 version_code = 3101
 min_sdk      = 8
 target_sdk   = 26
-original     = "original/AngryBirdsSeasons_v3.1.1.apk"
-# Not Rovio's signature: the APK a forum user sent is re-signed with the
-# public AOSP test key, so it was rebuilt by someone; there is no Rovio
-# 3.1.1 to compare the guest library with.
-signer_dn    = "EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US"
-signer_sha256 = "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc"
+original     = "../apks/com.rovio.angrybirdsseasons_3.1.1.apk"
+signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
+signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 
 [guest]
 abi    = "armeabi-v7a"

@@ -1,5 +1,5 @@
 # ---- per-game artifacts (never committed: copyrighted APKs, huge trees) ----
-games/*/original/
+games/apks/*
 games/*/work/
 games/*/data
 

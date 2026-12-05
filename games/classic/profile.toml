@@ -13,8 +13,8 @@ version_name = "8.0.3"
 version_code = 22680302
 min_sdk      = 16
 target_sdk   = 26
-original     = "original/com.rovio.angrybirds.8.0.3.apk"
-# apk sha256 3c86364e7052deb2b5ef258f24884e42f9b0fe78ef6dd42be95e7d62cbc82b1f
+original     = "../apks/com.rovio.angrybirds_8.0.3.apk"
+# apk sha256 0d533148bde4e2067f9138736dde22e49dcc6d7191d20d5061e2afb7dd35b75d
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 

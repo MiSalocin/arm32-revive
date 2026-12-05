@@ -16,7 +16,7 @@ version_name = "2.1"
 version_code = 1811
 min_sdk      = 9
 target_sdk   = 26
-original     = "original/AB_StarWars2_v2.1.apk"
+original     = "../apks/com.rovio.angrybirdsstarwarsii.ads_2.1.apk"
 signer_dn    = "CN=angrybirds_starwars2v2.1, OU=angrybirds_starwars2v2.1, O=angrybirds_starwars2v2.1"
 signer_sha256 = "6233a77e0c9acab69c1860e48eb79c22e76676c681279d61ec387ec3c48ca5f7"
 

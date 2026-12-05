@@ -16,7 +16,7 @@ version_name = "2.2.14"
 version_code = 221400
 min_sdk      = 16
 target_sdk   = 26
-original     = "original/angry-birds-space-hd-2-2-14.apk"
+original     = "../apks/com.rovio.angrybirdsspaceHD_2.2.14.apk"
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 

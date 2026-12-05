@@ -15,7 +15,7 @@ version_code = 18
 # package that targets below 24, and arm64-only devices start at 24 anyway.
 min_sdk      = 24
 target_sdk   = 24
-original     = "original/99_Bricks_base.apk"
+original     = "../apks/nl.weirdbeard.brickswizardacademy_2.5.0.apk"
 activity     = "com.prime31.UnityPlayerNativeActivity"  # launcher (devgate)
 
 [guest]

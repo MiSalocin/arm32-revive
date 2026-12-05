@@ -24,7 +24,7 @@ version_name = "1.9.25"
 version_code = 192500
 min_sdk      = 16
 target_sdk   = 26
-original     = "original/angry-birds-star-wars-ii-1-9-25-amz-assetpack.apk"
+original     = "../apks/com.rovio.angrybirdsstarwarsii.ads_1.9.25_amz.apk"
 # Signed by the Android test key (Amazon re-signed the app for its store),
 # not by Rovio -- we re-sign with our own key anyway.
 signer_dn    = "EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US"

@@ -15,7 +15,7 @@ version_code = 10137
 # package that targets below 24, and arm64-only devices start at 24 anyway.
 min_sdk      = 24
 target_sdk   = 24
-original     = "original/Minecraft-Story-Mode-v1-37-Mali-unlocked.apk"
+original     = "../apks/com.telltalegames.minecraft_1.37.apk"
 activity     = "com.telltalegames.telltale.GoogleActivity"  # launcher (devgate); the downloader is skipped (smali.patch)
 
 [guest]
