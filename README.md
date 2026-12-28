@@ -179,7 +179,7 @@ SHA-256.
 ```sh
 scripts/build-lib.sh                 # libabhost.so for phones (arm64, Android 10+)
 scripts/prepare-tree.sh rio          # decode the APK, move the engine, apply the port edits and get needed translation libraries
-python3 host/gen_apphost.py rio      # defines the libraries needed by the game to run. It can be run per game or with the '--union' flag and no game to generate for all
+python3 host/gen_apphost.py rio      # defines the libraries needed by the game to run. If you want to generate for a lot of games, run the prepare tree for all and run this without any game and ´--union' flag, so it generates one file for all, avoiding repeatedly recalling this function
 scripts/build-apk.sh rio             # -> games/rio/work/apk_signed.apk
 ```
 
