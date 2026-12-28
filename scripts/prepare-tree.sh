@@ -154,4 +154,10 @@ if [ -n "$GUEST_DEPS" ]; then
         i=$((i + 1))
     done
 fi
+
+if [ "$TREE" = "games/$GAME/work/apk_prod" ]; then
+    echo "== jni signatures =="
+    python3 scripts/jni_signatures.py "$GAME"
+fi
+
 echo "tree ready: $TREE"

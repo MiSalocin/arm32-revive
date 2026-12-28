@@ -17,7 +17,7 @@ version_name = "3.1.1"
 version_code = 3101
 min_sdk      = 8
 target_sdk   = 26
-original     = "../apks/com.rovio.angrybirdsseasons_3.1.1.apk"
+original     = "../../apks/com.rovio.angrybirdsseasons_3.1.1.apk"
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"
 

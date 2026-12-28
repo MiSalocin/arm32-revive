@@ -1,0 +1,54 @@
+diff -ru a/smali/com/burstly/lib/util/Utils.smali b/smali/com/burstly/lib/util/Utils.smali
+--- a/smali/com/burstly/lib/util/Utils.smali	2026-12-28 19:59:54.063450143 +0000
++++ b/smali/com/burstly/lib/util/Utils.smali	2026-12-28 19:59:54.191320763 +0000
+@@ -514,9 +514,9 @@
+ 
+     if-eqz v0, :cond_1
+ 
+-    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getDeviceId()Ljava/lang/String;
++    # ab-port: apps may not read phone identifiers since Android 10; use null
+ 
+-    move-result-object v0
++    const/4 v0, 0x0
+ 
+     :goto_0
+     if-eqz v0, :cond_2
+@@ -2107,9 +2107,9 @@
+ 
+     check-cast v0, Landroid/telephony/TelephonyManager;
+ 
+-    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getDeviceId()Ljava/lang/String;
++    # ab-port: apps may not read phone identifiers since Android 10; use null
+ 
+-    move-result-object v0
++    const/4 v0, 0x0
+ 
+     sput-object v0, Lcom/burstly/lib/util/Utils;->sRawDeviceId:Ljava/lang/String;
+ 
+diff -ru a/smali/com/greystripe/sdk/J.smali b/smali/com/greystripe/sdk/J.smali
+--- a/smali/com/greystripe/sdk/J.smali	2026-12-28 19:59:54.079528727 +0000
++++ b/smali/com/greystripe/sdk/J.smali	2026-12-28 19:59:54.192009703 +0000
+@@ -284,9 +284,9 @@
+ 
+     if-eqz v0, :cond_2
+ 
+-    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getDeviceId()Ljava/lang/String;
++    # ab-port: apps may not read phone identifiers since Android 10; use null
+ 
+-    move-result-object v0
++    const/4 v0, 0x0
+ 
+     :goto_0
+     if-eqz v0, :cond_0
+@@ -395,9 +395,9 @@
+ 
+     if-eqz v0, :cond_0
+ 
+-    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getLine1Number()Ljava/lang/String;
++    # ab-port: apps may not read phone identifiers since Android 10; use null
+ 
+-    move-result-object v1
++    const/4 v1, 0x0
+ 
+     if-eqz v1, :cond_0
+ 

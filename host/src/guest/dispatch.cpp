@@ -18311,6 +18311,29 @@ std::string Runtime::MapGuestPathString(const std::string& g) {
                 return p;
             }
         }
+        // An offline title gets the stock two-line hosts file, not the
+        // phone's. The bundled resolver reads the whole file on each lookup,
+        // one guest call per character tested, so a large one (ad blockers
+        // add many thousands of lines) stalls the calling thread.
+        if (g == "/etc/hosts" && !network_allowed_) {
+            static std::once_flag once;
+            static std::string stock;
+            std::call_once(once, [this] {
+                if (files_hostbase_.empty()) {
+                    return;
+                }
+                const std::string p =
+                    std::filesystem::path(files_hostbase_).parent_path().string() + "/hosts.stock";
+                if (FILE* f = std::fopen(p.c_str(), "w")) {
+                    const bool wrote =
+                        std::fputs("127.0.0.1       localhost\n::1             ip6-localhost\n", f) >= 0;
+                    if (std::fclose(f) == 0 && wrote) {
+                        stock = p;
+                    }
+                }
+            });
+            return stock.empty() ? std::string("/dev/null") : stock;
+        }
         if (g.compare(0, 5, "/sys/") == 0 || g.compare(0, 6, "/proc/") == 0 ||
             g == "/etc/resolv.conf" || g == "/etc/hosts") {
             return g;

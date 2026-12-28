@@ -10,13 +10,13 @@ strategy     = "jit"
 [apk]
 # A YouTuber's rework of Star Wars II 1.8.1, sent by a forum user. It has a
 # package of its own, so it lives next to `star-wars-ii-amz` as it is.
-package      = "angrybirds_starwars2v2.v1"
-label        = "Angry Birds Star Wars II v2.1"
+package      = "com.rovio.angrybirdsstarwarsii.rework"
+label        = "Angry Birds Star Wars II"
 version_name = "2.1"
 version_code = 1811
 min_sdk      = 9
 target_sdk   = 26
-original     = "../apks/com.rovio.angrybirdsstarwarsii.ads_2.1.apk"
+original     = "../../apks/com.rovio.angrybirdsstarwarsii.ads_2.1.apk"
 signer_dn    = "CN=angrybirds_starwars2v2.1, OU=angrybirds_starwars2v2.1, O=angrybirds_starwars2v2.1"
 signer_sha256 = "6233a77e0c9acab69c1860e48eb79c22e76676c681279d61ec387ec3c48ca5f7"
 
@@ -24,8 +24,8 @@ signer_sha256 = "6233a77e0c9acab69c1860e48eb79c22e76676c681279d61ec387ec3c48ca5f
 abi    = "armeabi-v7a"
 lib    = "libAngryBirdsStarWarsII.so"
 size   = 7964256
-sha256 = "9da07e013eb5ffe407471b49c318f7f720b19aa0b872d6f5cc7542197204f3ef"
-md5    = "6320cfaf36272506a8f5ade6038a4d0a"
+sha256 = "58497bdefce16f1e0a25398135efa455c743b45bd5e3566941f9e4e511f0f77f"
+md5    = "9243c5a6d944d9428cd0299066b949a6"
 
 [host]
 abi          = "arm64-v8a"

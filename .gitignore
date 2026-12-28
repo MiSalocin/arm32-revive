@@ -1,5 +1,5 @@
 # ---- per-game artifacts (never committed: copyrighted APKs, huge trees) ----
-games/apks/*
+apks/*
 games/*/work/
 games/*/data
 
@@ -42,3 +42,4 @@ Ghidra_Stella/
 
 # ---- local device settings (scripts/local.env.example) ----
 scripts/local.env
+scripts/jni_signatures.py

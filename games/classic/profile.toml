@@ -8,12 +8,12 @@ status       = "in-progress"    # shipped | in-progress | planned
 strategy     = "jit"            # jit = Dynarmic host emulating the ARM32 guest
 
 [apk]
-package      = "com.rovio.angrybirds"
 version_name = "8.0.3"
 version_code = 22680302
+package      = "com.rovio.angrybirds"
 min_sdk      = 16
 target_sdk   = 26
-original     = "../apks/com.rovio.angrybirds_8.0.3.apk"
+original     = "../../apks/com.rovio.angrybirds_8.0.3.apk"
 # apk sha256 0d533148bde4e2067f9138736dde22e49dcc6d7191d20d5061e2afb7dd35b75d
 signer_dn    = "O=Rovio Mobile Ltd, L=Helsinki, C=FI"
 signer_sha256 = "3bf281705398004c6f8e4ba8426c3ba2490385c3aeaf6b05b6440396c6a1a50d"

@@ -42,8 +42,8 @@ known issues.
 
 | Title | Version | Engine | Notes |
 |---|---|---|---|
-| Angry Birds (classic) | [8.0.3](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds/angry-birds-8-0-3-release/angry-birds-classic-8-0-3-android-apk-download/) | Rovio fusion | |
-| Angry Birds (classic) | [7.8.0](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds/angry-birds-7-8-0-release/angry-birds-7-8-0-android-apk-download/) | Rovio fusion | installs beside 8.0.3 as `com.rovio.angrybirds780` |
+| Angry Birds (classic) | [8.0.3](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds/angry-birds-8-0-3-release/angry-birds-classic-8-0-3-android-apk-download/) | Rovio fusion | Choose between 7.8.0 and 8.0.3 |
+| Angry Birds (classic) | [7.8.0](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds/angry-birds-7-8-0-release/angry-birds-7-8-0-android-apk-download/) | Rovio fusion | Choose between 7.8.0 and 8.0.3 |
 | Angry Birds Rio     | [2.6.13](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-rio/angry-birds-rio-2-6-13-release/angry-birds-rio-2-6-13-android-apk-download/) | Rovio fusion | |
 | Angry Birds Rio     | [1.0.0](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-rio/angry-birds-rio-1-0-0-release/angry-birds-rio-1-0-0-android-apk-download/) (2011) | Rovio ka3d, GLES 1.1 | installs beside 2.6.13 as `com.rovio.angrybirdsrio100` |
 | Angry Birds Seasons | [6.6.2](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-seasons/angry-birds-seasons-6-6-2-release/angry-birds-seasons-6-6-2-android-apk-download/) | Rovio fusion | |
@@ -51,10 +51,10 @@ known issues.
 | Angry Birds Space HD | [2.2.14](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-space-hd/angry-birds-space-hd-2-2-14-release/angry-birds-space-hd-2-2-14-android-apk-download/) | Rovio fusion | |
 | Angry Birds Star Wars HD | [1.5.13](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-star-wars-hd-2/angry-birds-star-wars-hd-2-1-5-13-release/angry-birds-star-wars-hd-1-5-13-android-apk-download/) | Rovio fusion | |
 | Angry Birds Star Wars II | 1.9.25 (Amazon) | Rovio fusion | the Google Play build has dead servers; use the Amazon one |
-| Angry Birds Star Wars II | [2.1](https://www.youtube.com/watch?v=ZKyENpZ1maU) (rework) | Rovio fusion | |
+| Angry Birds Star Wars II | [2.1](https://www.youtube.com/watch?v=ZKyENpZ1maU) (rework) | Rovio fusion | Both versions should work |
 | Angry Birds Stella | [1.1.5](https://www.apkmirror.com/apk/rovio-entertainment-corporation/angry-birds-slingshot-stella/angry-birds-slingshot-stella-1-1-5-release/angry-birds-slingshot-stella-1-1-5-android-apk-download/) | Rovio fusion | the Zappar scanner says "not available" |
-| 99 Bricks Wizard Academy | 2.5.0 | Unity 4.7 + Mono | |
-| Doodle Jump SpongeBob SquarePants | 1.02 | Unity 4.3 + Mono | sometimes hangs on the first logo (a race in Unity itself): restart it; short stutters while Mono compiles |
+| 99 Bricks Wizard Academy | [2.5.0](https://apkpure.com/99-bricks-wizard-academy/nl.weirdbeard.brickswizardacademy) | Unity 4.7 + Mono | |
+| Doodle Jump SpongeBob SquarePants | [1.02](https://archive.org/details/com.mtvn.SpongeBobDoodleJump-1.02) | Unity 4.3 + Mono | sometimes hangs on the first logo (a race in Unity itself): restart it; short stutters while Mono compiles |
 | Minecraft: Story Mode | 1.37 | Telltale | 5.6 GB split set, see its journal |
 
 All of them reach their menus on the test devices, and the Rovio titles have
@@ -65,6 +65,8 @@ in the profile).
 Tested on: a Samsung Galaxy A56 (Android 15, arm64 only) by hand, and a
 rooted "Android in Android" sandbox (7.1) that runs an automatic boot gate
 for every title.
+
+EDIT: Tested it in an Motorola Edge 70 running evolution X with android 17. In this setup, wasn't able to run MCSM nor find the same exact apk used by the original author.
 
 ## How it works
 
@@ -176,7 +178,8 @@ SHA-256.
 
 ```sh
 scripts/build-lib.sh                 # libabhost.so for phones (arm64, Android 10+)
-scripts/prepare-tree.sh rio          # decode the APK, move the engine, apply the port edits
+scripts/prepare-tree.sh rio          # decode the APK, move the engine, apply the port edits and get needed translation libraries
+python3 host/gen_apphost.py rio      # defines the libraries needed by the game to run. It can be run per game or with the '--union' flag and no game to generate for all
 scripts/build-apk.sh rio             # -> games/rio/work/apk_signed.apk
 ```
 
